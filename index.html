@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CMGA - Celebrity Meet & Greet Association</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background:#f8f8f8; color:#333; line-height:1.6; }
+    header { background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80'); background-size:cover; color:white; text-align:center; padding:120px 20px; }
+    .logo { font-size:3.5rem; font-weight:bold; color:#d4af37; }
+    .tag { font-size:1.2rem; margin:10px 0; }
+    .btn { background:#d4af37; color:black; padding:14px 32px; border:none; border-radius:50px; font-weight:bold; text-decoration:none; display:inline-block; margin-top:20px; }
+    section { padding:60px 20px; text-align:center; }
+    .container { max-width:900px; margin:auto; }
+    .card { background:white; padding:30px; margin:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+    footer { background:#1a1a1a; color:white; text-align:center; padding:30px; }
+    form input, form textarea { width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:8px; }
+    form button { background:#d4af37; color:black; border:none; padding:14px; width:100%; border-radius:8px; font-weight:bold; cursor:pointer; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">CMGA</h1>
+      <p class="tag">Celebrity Meet & Greet Association</p>
+      <a href="#contact" class="btn">Book a Meet & Greet</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>About CMGA</h2>
+      <p>CMGA connects celebrities with fans and loved ones they can't reach directly due to restrictions.</p>
+      <div class="card">
+        <h3>Bella</h3>
+        <p><em>Agent, CMGA</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#f0f0f0;">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="card">Exclusive Fan Events</div>
+      <div class="card">Private Introductions</div>
+      <div class="card">Surprise Greetings</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="text" name="celebrity" placeholder="Celebrity Name" />
+        <textarea name="message" rows="4" placeholder="Your Request..." required></textarea>
+        <button type="submit">Send Request</button>
+      </form>
+      <p style="margin-top:20px;"><strong>Email:</strong> bellaaridge381@gmail.com</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 CMGA. All rights reserved. | Agent: Bella</p>
+  </footer>
+
+</body>
+</html>
