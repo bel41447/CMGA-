@@ -1,0 +1,138 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>CMGA - Celebrity Meet & Greet Association</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d4af37;
+            --dark: #1a1a1a;
+            --light: #f9f9f9;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family: 'Open Sans', sans-serif; background: var(--light); color: #333; line-height:1.6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--dark); }
+        .container { width:90%; max-width:1200px; margin:auto; padding:20px 0; }
+        header { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80'); background-size:cover; color:white; text-align:center; padding:100px 20px; }
+        .logo { font-size:3.5rem; font-weight:700; color:var(--primary); letter-spacing:2px; }
+        .tagline { font-size:1.3rem; margin:15px 0; font-style:italic; }
+        .btn { display:inline-block; background:var(--primary); color:black; padding:12px 30px; border-radius:50px; text-decoration:none; font-weight:600; margin-top:20px; transition:0.3s; }
+        .btn:hover { background:#ffd700; transform:scale(1.05); }
+        section { padding:60px 0; }
+        .section-title { text-align:center; font-size:2.2rem; margin-bottom:40px; position:relative; }
+        .section-title:after { content:''; width:80px; height:4px; background:var(--primary); display:block; margin:15px auto; }
+        #about, #contact { background:#fff; }
+        #services { background:#f5f5f5; }
+        .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:30px; }
+        .card { background:white; padding:30px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.05); text-align:center; transition:0.3s; }
+        .card:hover { transform:translateY(-10px); box-shadow:0 15px 30px rgba(0,0,0,0.1); }
+        .card i { font-size:3rem; color:var(--primary); margin-bottom:20px; }
+        .team { text-align:center; margin-top:50px; }
+        .team img { width:150px; height:150px; border-radius:50%; object-fit:cover; border:5px solid var(--primary); }
+        .team h3 { margin:15px 0 5px; }
+        .team p { color:#777; font-style:italic; }
+        footer { background:var(--dark); color:white; text-align:center; padding:40px 20px; }
+        form { max-width:600px; margin:auto; display:grid; gap:15px; }
+        input, textarea { padding:15px; border:1px solid #ddd; border-radius:8px; font-size:1rem; }
+        input:focus, textarea:focus { outline:none; border-color:var(--primary); }
+        .form-btn { background:var(--primary); color:black; border:none; padding:15px; font-weight:600; cursor:pointer; border-radius:8px; }
+        @media (max-width:768px) { .logo { font-size:2.5rem; } header { padding:80px 20px; } }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">CMGA</h1>
+            <p class="tagline">Celebrity Meet & Greet Association</p>
+            <h2 style="margin:20px 0; font-size:2rem;">Connecting Stars to Their Biggest Fans</h2>
+            <a href="#contact" class="btn">Book a Meet & Greet</a>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About CMGA</h2>
+            <p style="text-align:center; max-width:800px; margin:auto; font-size:1.1rem;">
+                CMGA is the premier agency that creates unforgettable, authentic meet-and-greet experiences between celebrities and their fans. 
+                From exclusive fan events to private introductions, we make dreams come true.
+            </p>
+
+            <div class="team">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Bella A">
+                <h3>Bella A</h3>
+                <p>Founder & Head of CMGA</p>
+                <p style="max-width:600px; margin:20px auto; font-size:0.95rem;">
+                    With over 10 years in entertainment and fan engagement, Bella A leads CMGA with passion and precision, 
+                    ensuring every connection is meaningful, safe, and memorable.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-star"></i>
+                    <h3>Exclusive Fan Events</h3>
+                    <p>Organized meet-and-greets, photo ops, and Q&A sessions with top celebrities.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users"></i>
+                    <h3>Private Introductions</h3>
+                    <p>One-on-one meetings for super fans, influencers, or charity causes.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-gift"></i>
+                    <h3>Surprise Greetings</h3>
+                    <p>Surprise your loved ones with a personal video or in-person visit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p style="text-align:center; margin-bottom:30px;">Ready to connect your favorite star with their fans?</p>
+
+            <form action="https://formspree.io/f/your-email-here" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="celebrity" placeholder="Celebrity Name">
+                <textarea name="message" rows="5" placeholder="Tell us about your request..." required></textarea>
+                <button type="submit" class="form-btn">Send Request</button>
+            </form>
+
+            <p style="text-align:center; margin-top:30px; color:#777;">
+                <i class="fas fa-envelope"></i> contact@cmgaofficial.com<br>
+                <i class="fab fa-instagram"></i> @cmga_official
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CMGA - Celebrity Meet & Greet Association. All rights reserved.</p>
+            <p>Founded by Bella A</p>
+        </div>
+    </footer>
+
+    <!-- Formspree (Free Contact Form) -->
+    <script>
+        // Replace with your email after signing up at formspree.io
+        // Example: https://formspree.io/f/xabc1234
+    </script>
+
+</body>
+</html>
